@@ -15,9 +15,9 @@ export default function Galeria() {
     }
 
     return (
-        <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+        <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-gray-500">
             <div className="flex flex-col items-center justify-center m-5">
-                <h1 className="text-9xl font-bold">Galeria de Fotos</h1>
+                <h1 className="text-6xl font-bold">Galeria de Fotos</h1>
             </div>
             <div className="grid grid-cols-3 gap-2">
                 {photosList.map((photo) => (
@@ -26,25 +26,11 @@ export default function Galeria() {
             </div>
 
             {selectedPhoto && (
-                <div
-                    className="fixed inset-0 bg-black/80 flex items-center justify-center z-50"
-                    onClick={handleClose}
-                >
-                    <button
-                        className="absolute top-6 right-6 text-white text-4xl font-bold cursor-pointer hover:text-red-400 transition-colors duration-200"
-                        onClick={handleClose}
-                    >
-                        ✕
-                    </button>
-                    <img
-                        src={selectedPhoto}
-                        alt="Foto em tela cheia"
-                        className="max-w-[90vw] max-h-[90vh] object-contain rounded-lg shadow-2xl"
-                        onClick={(e) => e.stopPropagation()}
-                    />
+                <div className="fixed inset-0 bg-black/80 flex items-center justify-center z-50" onClick={handleClose}>
+                    <button className="absolute top-6 right-6 text-white text-4xl font-bold cursor-pointer hover:text-red-400 transition-colors duration-200" onClick={handleClose}>✕</button>
+                    <img src={selectedPhoto} alt="Foto em tela cheia" className="max-w-[90vw] max-h-[90vh] object-contain rounded-lg shadow-2xl" onClick={(e) => e.stopPropagation()}/>
                 </div>
             )}
         </div>
     );
 }
-
