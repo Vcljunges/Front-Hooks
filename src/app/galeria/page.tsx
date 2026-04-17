@@ -15,7 +15,7 @@ export default function Galeria() {
     }
 
     return (
-        <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-gray-500">
+        <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-gray-950">
             <div className="flex flex-col items-center justify-center m-5">
                 <h1 className="text-6xl font-bold">Galeria de Fotos</h1>
             </div>
